@@ -1,0 +1,49 @@
+.wrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.table th,
+.table td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.table th {
+  background: #f8fafc;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.actions button {
+  padding: 0.25rem 0.6rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.actions button.danger {
+  color: #dc2626;
+  border-color: #fecaca;
+}
+
+.empty {
+  color: #64748b;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .table {
+    font-size: 0.8rem;
+  }
+}
